@@ -51,13 +51,5 @@ See [`examples/example_usage.m`](examples/example_usage.m) for a reproducible sy
 - `examples/example_usage.m` - demo script creating synthetic data and launching the GUI.
 - `README.md` - usage and requirements.
 - `LICENSE` - open-source license (MIT).
-- `SUBMISSION_METADATA.md` - suggested title, short description, extended description, keywords, and submission fields.
-- `SUBMISSION_CHECKLIST.md` - checklist mapped to Lovelace Square contributor guidance.
 
-## Notes For Submission
 
-This package is prepared to match Lovelace Square code-package guidance: source code + documentation + example usage + open license.
-
-## Contact
-
-Please update author/contact details in `SUBMISSION_METADATA.md` before submitting.
