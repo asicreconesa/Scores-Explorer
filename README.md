@@ -1,6 +1,15 @@
-﻿# ScoresExplorer
+# ScoresExplorer
 
 Interactive MATLAB GUI for exploring 2D score space and extracting ROI-specific spectra from a matrix.
+
+## Repository
+
+The source code is available on the [Scores Explorer GitHub repository](https://github.com/asicreconesa/Scores-Explorer).
+
+## Version History
+
+- **v1.1.0** - Same functionality as v1.0.0; added the GitHub repository link.
+- **v1.0.0** - Initial release.
 
 ## What This Tool Does
 
